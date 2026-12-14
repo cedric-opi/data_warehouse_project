@@ -11,6 +11,8 @@ Script Purpose:
 IF OBJECT_ID('bronze.crm_cust_info', 'U') IS NOT NULL
     DROP TABLE bronze.crm_cust_info;
 
+USE DataWarehouse;
+
 
 GO
 CREATE TABLE bronze.crm_cust_info (

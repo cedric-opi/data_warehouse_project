@@ -20,6 +20,10 @@ Note:
     Change them to the folder where you saved the datasets.
 ===============================================================================
 */
+USE DataWarehouse;
+
+
+GO
 CREATE OR ALTER PROCEDURE bronze.load_bronze
 AS
 BEGIN
@@ -104,3 +108,4 @@ BEGIN
         PRINT '==========================================';
     END CATCH
 END
+EXECUTE bronze.load_bronze ;
