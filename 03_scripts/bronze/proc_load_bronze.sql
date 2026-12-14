@@ -104,5 +104,3 @@ BEGIN
         PRINT '==========================================';
     END CATCH
 END
-SELECT *
-FROM   bronze.crm_prd_info;
